@@ -51,7 +51,7 @@ for (const [g, hub] of owner) {
   const heroEnd = h.indexOf("</section>", mainOpen);
   if (heroEnd < 0) { log.push(`MISS  ${g} — no hero section`); continue; }
   const at = heroEnd + "</section>".length;
-  const bar = `\n<div class="hub-uplink"><div class="container"><p>Part of our <a href="${hub.slug}"><strong>${hub.h1}</strong></a> — see all ${
+  const bar = `\n<div class="hub-uplink"><div class="container"><p>Part of our <a href="${hub.slug}"><strong>${hub.h1}</strong></a>: see all ${
     [...owner.values()].filter((x) => x.slug === hub.slug).length
   } guides in this category.</p></div></div>\n`;
   set(g, h.slice(0, at) + bar + h.slice(at));

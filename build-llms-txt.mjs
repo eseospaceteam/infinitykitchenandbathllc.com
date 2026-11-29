@@ -65,8 +65,8 @@ const RULES = [
   ].includes(s)],
   // The "ideas" lists share the best-* prefix with the how-to-choose guides,
   // so they are matched by the SUPPORTING_LISTS set above, not by slug.
-  ['Best-of lists — local contractors', (s) => /^top-/.test(s)],
-  ['Best-of lists — ideas & materials', (s) => SUPPORTING_LISTS.has(s)],
+  ['Best-of lists: local contractors', (s) => /^top-/.test(s)],
+  ['Best-of lists: ideas & materials', (s) => SUPPORTING_LISTS.has(s)],
   ['Choosing a contractor', (s) => /^best-/.test(s)],
   ['Costs & budgeting', (s) => /(-cost|-costs|costs\.html|-roi)\.html$/.test(s)],
   ['Comparisons', (s) => /-vs-/.test(s)],
@@ -166,7 +166,7 @@ for (const key of ORDER) {
 }
 
 // ------------------------- llms-full.txt -----------------------------------
-let full = `# ${BRAND} — full site content\n\n> ${SUMMARY}\n\n`;
+let full = `# ${BRAND}: full site content\n\n> ${SUMMARY}\n\n`;
 full += `Generated from ${slugs.length} pages. Source: ${ORIGIN}/sitemap.xml\n\n`;
 for (const key of ORDER) {
   const rows = buckets.get(key);

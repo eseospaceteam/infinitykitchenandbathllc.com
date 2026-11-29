@@ -127,7 +127,7 @@ function page(cfg) {
   const ph = PHONE[cfg.region];
   const svc = cfg.kind === "bathroom" ? BATH : KITCHEN;
   const gmap = `https://www.google.com/maps?q=${encodeURIComponent("Infinity Kitchens and Baths, 316 N Central Ave, Avondale, AZ 85323")}&output=embed`;
-  const title = `${cfg.city} ${cfg.service} | Free Estimate | Infinity Kitchens and Baths`;
+  const title = `${cfg.city} ${cfg.service} | Free Estimate | Infinity K&amp;B`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -279,7 +279,7 @@ const PAGES = [];
 for (const key of ["avondale"]) {
   const c = CITIES[key]; const ph = PHONE[c.region];
   PAGES.push({ slug: `bathroom-remodeling-${key}`, kind: "bathroom", service: "Bathroom Remodeling", serviceLower: "bathroom remodeling", city: c.city, region: c.region, area: c.area,
-    metaDesc: `${c.city}, AZ bathroom remodeling — walk-in showers, tub-to-shower conversions, vanities, and tile. Factory-direct, licensed AZ ROC #339999. Free estimate. Call ${ph.display}.`,
+    metaDesc: `${c.city}, AZ bathroom remodeling: walk-in showers, tub-to-shower conversions, vanities, and tile. Factory-direct, AZ ROC #339999. Free estimate.`,
     h1: `${c.city} Bathroom Remodeling, Done Right`,
     heroSub: `Walk-in showers, tub-to-shower conversions, custom tile, and full bathroom renovations for ${c.city} homes.`,
     bullets: ["Free in-home estimate, no pressure", "Walk-in showers & tub-to-shower conversions", "Aging-in-place & ADA-friendly designs", "5.0 star Google rating · AZ ROC #339999"],
@@ -295,7 +295,7 @@ for (const key of ["avondale"]) {
     ctaHead: `Ready to Remodel Your ${c.city} Bathroom?`,
     ctaSub: "Book a free in-home consultation. We'll measure, talk through your ideas, and give you a clear written estimate — no pressure." });
   PAGES.push({ slug: `kitchen-remodeling-${key}`, kind: "kitchen", service: "Kitchen Remodeling", serviceLower: "kitchen remodeling", city: c.city, region: c.region, area: c.area,
-    metaDesc: `${c.city}, AZ kitchen remodeling — custom cabinets, countertops, islands, and backsplash. Factory-direct, licensed AZ ROC #339999. Free design consult. Call ${ph.display}.`,
+    metaDesc: `${c.city}, AZ kitchen remodeling: custom cabinets, countertops, islands, and backsplash. Factory-direct, AZ ROC #339999. Free design consult.`,
     h1: `${c.city} Kitchen Remodeling That Fits Your Life`,
     heroSub: `Custom cabinets, countertops, islands, and backsplashes for ${c.city} kitchens, installed by our own crews.`,
     bullets: ["Free design consultation, no pressure", "Custom & semi-custom cabinetry", "Quartz & granite countertops", "5.0 star Google rating · AZ ROC #339999"],
@@ -311,7 +311,7 @@ for (const key of ["avondale"]) {
     ctaHead: `Ready to Remodel Your ${c.city} Kitchen?`,
     ctaSub: "Book a free design consultation. We'll plan the layout, materials, and budget around how you actually cook — no pressure." });
   PAGES.push({ slug: `kitchen-cabinets-${key}`, kind: "kitchen", service: "Kitchen Cabinets", serviceLower: "kitchen cabinets", city: c.city, region: c.region, area: c.area,
-    metaDesc: `Custom and semi-custom kitchen cabinets in ${c.city}, AZ — new cabinetry, refacing, and refinishing installed by our own crews. Licensed AZ ROC #339999. Free estimate. Call ${ph.display}.`,
+    metaDesc: `Custom and semi-custom kitchen cabinets in ${c.city}, AZ: new cabinetry, refacing, and refinishing by our own crews. AZ ROC #339999. Free estimate.`,
     h1: `Custom Kitchen Cabinets in ${c.city}, AZ`,
     heroSub: `New cabinetry, refacing, and refinishing for ${c.city} kitchens — measured, built, and installed by one accountable team.`,
     bullets: ["Free in-home measure and quote", "Custom, semi-custom & RTA cabinetry", "Refacing and refinishing when the boxes are sound", "5.0 star Google rating · AZ ROC #339999"],
@@ -327,7 +327,7 @@ for (const key of ["avondale"]) {
     ctaHead: `Get a Free Cabinet Quote in ${c.city}`,
     ctaSub: "We'll measure your kitchen, talk through refacing versus replacement, and give you a clear written estimate — no pressure." });
   PAGES.push({ slug: `kitchen-countertops-${key}`, kind: "kitchen", service: "Kitchen Countertops", serviceLower: "kitchen countertops", city: c.city, region: c.region, area: c.area,
-    metaDesc: `Kitchen countertop installation in ${c.city}, AZ — quartz, granite, and solid surface, templated and installed by our own crews. Licensed AZ ROC #339999. Free estimate. Call ${ph.display}.`,
+    metaDesc: `Countertop installation in ${c.city}, AZ: quartz, granite, and solid surface, templated and installed by our own crews. AZ ROC #339999. Free estimate.`,
     h1: `Kitchen Countertop Installation in ${c.city}, AZ`,
     heroSub: `Quartz, granite, and solid-surface countertops for ${c.city} kitchens — templated, fabricated, and installed by one team.`,
     bullets: ["Free in-home template and quote", "Quartz, granite & solid surface", "Undermount sinks and backsplash handled together", "5.0 star Google rating · AZ ROC #339999"],
